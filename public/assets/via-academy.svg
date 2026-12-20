@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="name" viewBox="0 0 2220 700" width="2220" height="700">
+  <title id="name">VIA Academy</title>
+  <defs>
+    <linearGradient id="navy" x1="0%" y1="0%" x2="75%" y2="100%">
+      <stop stop-color="#11375B"/><stop offset=".54" stop-color="#071E39"/><stop offset="1" stop-color="#0D2B4B"/>
+    </linearGradient>
+    <linearGradient id="gilt" x1="0%" y1="25%" x2="90%" y2="72%">
+      <stop stop-color="#AC701D"/><stop offset=".18" stop-color="#F6C55A"/><stop offset=".36" stop-color="#D69729"/><stop offset=".57" stop-color="#FFDB78"/><stop offset=".8" stop-color="#C58B2B"/><stop offset="1" stop-color="#996219"/>
+    </linearGradient>
+    <linearGradient id="branch" gradientUnits="userSpaceOnUse" x1="202" y1="280" x2="8" y2="634">
+      <stop stop-color="#A46B1E"/><stop offset=".24" stop-color="#E8B347"/><stop offset=".49" stop-color="#B3761B"/><stop offset=".65" stop-color="#E1A331"/><stop offset="1" stop-color="#895419"/>
+    </linearGradient>
+    <linearGradient id="gleam" x2=".95" y2=".25"><stop stop-color="#8D5610"/><stop offset=".55" stop-color="#FFDC78"/><stop offset="1" stop-color="#F3AF36"/></linearGradient>
+    <path id="shield" d="M394 46C323 114 230 145 142 145C136 347 168 512 394 652C620 512 652 347 646 145C558 145 465 114 394 46Z"/>
+    <g id="bay">
+      <path d="M81 264C40 519 193 602 314 638C379 658 456 682 492 723L452 713C393 667 301 663 206 607C86 535 47 402 81 264Z"/>
+      <path d="M77 310C58 264 75 225 116 193C120 246 105 273 77 310ZM73 383C37 358 21 329 35 270C68 310 78 339 73 383ZM81 390C79 341 95 315 134 285C132 340 112 358 81 390ZM97 465C56 442 24 435 17 364C62 396 81 417 97 465ZM109 475C93 427 106 397 138 363C151 418 132 443 109 475ZM145 548C110 525 64 547 32 466C93 484 122 505 145 548ZM176 567C135 536 133 494 160 440C193 497 171 526 176 567ZM214 599C168 607 133 627 81 561C132 562 165 563 214 599ZM258 616C221 594 199 576 205 509C255 549 251 576 258 616ZM297 646C250 633 239 690 159 640C217 611 254 620 297 646Z"/>
+      <path fill="#FFE19B" opacity=".34" d="M77 310Q69 259 116 193C75 225 58 264 77 310ZM73 383Q44 332 35 270C21 329 37 358 73 383ZM81 390Q91 346 134 285C95 315 79 341 81 390ZM97 465Q55 432 17 364C24 435 56 442 97 465ZM109 475Q108 427 138 363C106 397 93 427 109 475ZM145 548Q82 523 32 466C64 547 110 525 145 548ZM176 567Q153 520 160 440C133 494 135 536 176 567ZM214 599Q148 592 81 561C133 627 168 607 214 599ZM258 616Q226 568 205 509C199 576 221 594 258 616ZM297 646Q219 657 159 640C239 690 250 633 297 646Z"/>
+    </g>
+  </defs>
+  <g transform="translate(0 -35)">
+    <g fill="url(#branch)">
+      <use xlink:href="#bay"/><use xlink:href="#bay" transform="translate(788 0) scale(-1 1)"/>
+    </g>
+    <use xlink:href="#shield" fill="url(#navy)"/>
+    <g fill="none" stroke="url(#gilt)">
+      <use xlink:href="#shield" stroke-width="12" transform="translate(394 349) scale(.93) translate(-394 -349)"/>
+      <use xlink:href="#shield" stroke-width="6" transform="translate(394 349) scale(.86) translate(-394 -349)"/>
+    </g>
+    <path fill="url(#gilt)" d="M201 222H333V230C298 230 293 249 308 281L404 469L486 286C504 244 490 232 460 230V222H586V230C557 234 538 255 522 290L399 554H386L256 285Q233 236 201 230Z"/>
+    <path fill="#F5BC46" d="M394 177L402 235L430 214L409 242L461 250L409 258L430 286L402 265L394 323L386 265L358 286L379 258L327 250L379 242L358 214L386 235Z"/>
+    <path fill="#FFE39A" d="M394 177V250L386 235ZM327 250H394L379 258ZM394 250L402 265L394 323ZM394 250L409 242L461 250Z"/>
+  </g>
+  <g fill="#0B2544" transform="translate(122 -46)">
+    <path d="M750 133H954V144C908 150 896 168 911 198L1041 431L1147 215C1173 161 1150 149 1106 144V133H1282V144C1233 150 1206 176 1181 224L1022 525H996L829 218C802 170 787 155 750 144Z"/>
+    <path transform="translate(-13 0)" d="M1317 133H1525V144C1477 150 1466 163 1466 201V451C1466 490 1477 505 1525 510V521H1317V510C1365 505 1376 490 1376 451V201C1376 163 1365 150 1317 144Z"/>
+    <path fill-rule="evenodd" d="M1793 128H1808L1993 451C2017 493 2037 505 2074 510V521H1852V510C1893 506 1908 490 1884 447L1848 384H1688L1666 432C1644 483 1658 502 1710 510V521H1549V510C1587 501 1609 472 1632 430ZM1699 361L1835 361L1763 229Z"/>
+  </g>
+  <g transform="translate(122 -46)">
+    <path fill="url(#gleam)" d="M751 602H877V616H751Z"/><path fill="url(#gleam)" d="M2074 602H1948V616H2074Z" transform="translate(4022 0) scale(-1 1)"/>
+    <g fill="#0B2544" fill-rule="evenodd" transform="translate(911.5 559)">
+      <path id="letter-a" d="M0 100L44 0H63L107 100H85L75 77H31L21 100ZM38 60H68L53 24Z"/>
+      <path d="M248 17L235 31C214 7 178 20 178 50S213 93 236 69L249 82C219 120 157 103 157 50C157 -1 218 -18 248 17Z"/>
+      <use xlink:href="#letter-a" x="294"/>
+      <path d="M456 0H494C567 0 567 100 494 100H456ZM476 18V82H494C539 82 539 18 494 18Z"/>
+      <path d="M606 0H681V18H626V41H675V58H626V82H682V100H606Z"/>
+      <path d="M743 100V0H765L796 47L827 0H849V100H829V32L797 80H795L763 32V100Z"/>
+      <path d="M899 0H923L950 44L978 0H1001L960 62V100H940V62Z"/>
+    </g>
+  </g>
+</svg>

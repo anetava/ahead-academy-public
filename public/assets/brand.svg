@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="VIA Academy">
+ <path fill="#0B2544" stroke="#E8B347" stroke-width="2.6" d="M32 2Q19 11 4 11C4 37 10 49 32 62C54 49 60 37 60 11Q45 11 32 2Z"/>
+ <path fill="#FFCF59" d="M9 19h18v2c-4 .2-5 1-3 5l9 17 9-17c2-4 0-5-4-5v-2h17v2c-4 0-6 2-8 6L34 53h-4L16 27c-2-4-3-6-7-6Z"/>
+ <path fill="#FFDC78" d="m32 10 1.65 6.35L39 18l-5.35 1.65L32 26l-1.65-6.35L25 18l5.35-1.65Z"/>
+</svg>
